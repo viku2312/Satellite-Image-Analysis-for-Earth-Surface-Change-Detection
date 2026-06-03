@@ -1,5 +1,5 @@
 # Satellite-Image-Analysis-for-Earth-Surface-Change-Detection
-CNN-U-Net based Satellite Image Change Detection using Flask and PyTorch
+CNN-U-Net based Satellite Image Analysis For Earth Surface Change Detection using Flask and PyTorch
 
 A Deep Learning-based Satellite Image Change Detection System that detects and visualizes changes between two satellite images captured at different time periods using a CNN-U-Net architecture. The system provides an interactive Flask web application for image upload, automated analysis, graphical visualization, and AI-generated summaries.
 
