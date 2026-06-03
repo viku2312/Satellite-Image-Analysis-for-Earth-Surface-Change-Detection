@@ -259,8 +259,11 @@ The trained model file (`trained_unet.pth`) is not included in this repository d
 ## 👨‍💻 Developer
 
 **Vivek Kumar**
+
 **Shakti**
+
 **Sushma Yadav**
+
 **Vivek Srivas**
 
 B.Tech Information Technology
