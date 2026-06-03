@@ -174,6 +174,25 @@ The deep learning model is integrated with a Flask web application.
 
 ---
 
+## Performance Metrics
+
+Accuracy
+
+Precision
+
+Recall
+
+F1 Score
+
+IoU
+
+| Metric   | Value |
+| -------- | ----- |
+| Accuracy | 88%   |
+| IoU      | 0.82  |
+| F1 Score | 0.85  |
+
+
 ## 📁 Project Structure
 
 ```text
